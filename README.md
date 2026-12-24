@@ -43,8 +43,8 @@ Dataset source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/da
 - [x] Dataset exploration and preprocessing
 - [x] Step perceptron
 - [x] Sigmoid perceptron
-- [ ] Logistic regression with BCE
-- [ ] Model evaluation and comparison
+- [x] Logistic regression with BCE
+- [x] Model evaluation and comparison
 
 ## Objective
 
