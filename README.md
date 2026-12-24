@@ -12,7 +12,7 @@ In this project I implement three different methods:
 
 ## Dataset
 
-Breast Cancer Wisconsin (Diagnostic) Dataset**
+Breast cancer (wisconsin) dataset
 
 - 569 records
 - 30 numerical columns
@@ -41,7 +41,7 @@ Dataset source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/da
 ## Current State of Project
 
 - [x] Dataset exploration and preprocessing
-- [ ] Step perceptron
+- [x] Step perceptron
 - [ ] Sigmoid perceptron
 - [ ] Logistic regression with BCE
 - [ ] Model evaluation and comparison
